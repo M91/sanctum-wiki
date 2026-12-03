@@ -11,9 +11,9 @@ Add `play.sanctumcraft.com` to your Minecraft Java multiplayer list. Once you ar
 
 1. Explore the Survival spawn and its NPCs.
 2. Run `/daily` to open the Sanctum Steward's 31-day reward calendar. Click the green day to claim an available reward.
-3. Run `/vote` to open your voting page. Each confirmed vote earns a Vote Tier I key; see [Voting](/guides/voting/) for collection and upgrades.
+3. Run `/vote` to open your voting page. Each confirmed vote earns a Vote Tier I key; see [Voting](../voting/) for collection and upgrades.
 4. Run `/rewards` to check any keys or other rewards waiting for collection. Use `/rewards claim` when you have inventory space.
 
 Your daily reward becomes available 24 hours after your last claim. If more than 48 hours pass without a claim, the sequence starts again at Day 1.
 
-If a command or reward does not work, see [Getting Help](/guides/getting-help/).
+If a command or reward does not work, see [Getting Help](../getting-help/).

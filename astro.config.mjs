@@ -2,7 +2,8 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: 'https://wiki.sanctumcraft.com',
+  site: 'https://m91.github.io',
+  base: '/sanctum-wiki',
   integrations: [
     starlight({
       title: 'SanctumCraft Wiki',
@@ -10,7 +11,7 @@ export default defineConfig({
       customCss: ['./src/styles/custom.css'],
       tableOfContents: false,
       sidebar: [
-        { label: 'Home', link: '/' },
+        { slug: 'index', label: 'Home' },
         {
           label: 'Player Guides',
           items: ['guides/getting-started', 'guides/voting', 'guides/getting-help'],
