@@ -2,8 +2,7 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
-  site: 'https://m91.github.io',
-  base: '/sanctum-wiki',
+  site: 'https://wiki.sanctumcraft.com',
   integrations: [
     starlight({
       title: 'SanctumCraft Wiki',
