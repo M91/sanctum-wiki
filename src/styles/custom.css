@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --sl-font: 'Oxanium', sans-serif;
+  --sl-color-accent-low: #083b3d;
+  --sl-color-accent: #54dec5;
+  --sl-color-accent-high: #dff9f1;
+  --sl-color-bg: #030a12;
+  --sl-color-bg-nav: #071f2b;
+  --sl-color-bg-sidebar: #081827;
+  --sl-color-bg-inline-code: #112944;
+  --sl-color-hairline: #244653;
+  --sl-color-hairline-light: #1b3542;
+  --sl-color-text: #e0f5f3;
+  --sl-color-text-accent: #54dec5;
+}
+
+:root[data-theme='light'] {
+  --sl-color-accent-low: #dff7f2;
+  --sl-color-accent: #126d63;
+  --sl-color-accent-high: #083b3d;
+  --sl-color-bg: #f5faf9;
+  --sl-color-bg-nav: #e8f5f3;
+  --sl-color-bg-sidebar: #eef8f6;
+  --sl-color-bg-inline-code: #dcefeb;
+  --sl-color-hairline: #bdd8d3;
+  --sl-color-hairline-light: #d1e6e2;
+  --sl-color-text: #102b35;
+  --sl-color-text-accent: #126d63;
+}
+
+.site-title,
+h1,
+h2,
+h3 {
+  font-weight: 700;
+}
+
+header.header {
+  border-bottom: 1px solid var(--sl-color-hairline);
+}
+
+:root:not([data-theme='light']) .hero {
+  border: 1px solid rgba(84, 222, 197, 0.22);
+  border-radius: 14px;
+  background: linear-gradient(145deg, rgba(10, 42, 53, 0.95), rgba(8, 24, 39, 0.95));
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #54dec5;
+  outline-offset: 3px;
+}
