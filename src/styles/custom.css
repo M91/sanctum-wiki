@@ -52,3 +52,9 @@ button:focus-visible {
   outline: 2px solid #54dec5;
   outline-offset: 3px;
 }
+
+.wiki-join-image {
+  display: block;
+  width: min(100%, 26rem);
+  height: auto;
+}

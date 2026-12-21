@@ -7,7 +7,7 @@ description: Addresses, links, and the basics of joining SanctumCraft.
 
 **Java Edition address:** `play.sanctumcraft.com`
 
-![javaconnect](/assets/java.png)
+<img class="wiki-join-image" src="/assets/java.png" alt="Minecraft Java server setup showing the SanctumCraft address and resource packs enabled" loading="lazy" />
 
 Join the network lobby, then enter Survival. Accept the resource pack when prompted so custom items, menus, and portal art display correctly. See [Getting Started](/guides/getting-started/) for your first activities.
 
