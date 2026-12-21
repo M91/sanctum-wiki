@@ -1,5 +1,5 @@
 ---
-title: Vote Crates
+title: 🗝️ Vote Crates
 description: Preview prizes, open crates, and upgrade vote keys.
 ---
 

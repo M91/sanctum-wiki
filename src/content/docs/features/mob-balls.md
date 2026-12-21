@@ -1,5 +1,5 @@
 ---
-title: Mob Balls
+title: 🟠 Mob Balls
 description: Capture and release eligible mobs with SanctumCraft Mob Balls.
 ---
 

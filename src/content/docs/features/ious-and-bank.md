@@ -1,5 +1,5 @@
 ---
-title: IOUs and the Bank
+title: 🏦 IOUs and the Bank
 description: Store, withdraw, trade, and redeem genuine Sanctum IOUs.
 ---
 

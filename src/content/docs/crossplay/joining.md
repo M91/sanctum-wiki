@@ -1,5 +1,5 @@
 ---
-title: Joining on Java or Bedrock
+title: 🎮 Joining on Java or Bedrock
 description: Current connection information for Minecraft editions.
 ---
 

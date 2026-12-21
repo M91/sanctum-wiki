@@ -1,5 +1,5 @@
 ---
-title: Voting
+title: 🗳️ Voting
 description: Vote for SanctumCraft and collect Vote Crate keys.
 ---
 

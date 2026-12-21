@@ -1,5 +1,5 @@
 ---
-title: Daily Rewards
+title: 📅 Daily Rewards
 description: Claim your 31-day reward calendar with the Sanctum Steward.
 ---
 

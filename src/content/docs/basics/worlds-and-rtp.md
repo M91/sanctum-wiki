@@ -1,5 +1,5 @@
 ---
-title: Worlds and Random Teleport
+title: 🗺️ Worlds and Random Teleport
 description: Choose a Survival destination and travel safely with RTP.
 ---
 

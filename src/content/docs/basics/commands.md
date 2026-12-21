@@ -1,5 +1,5 @@
 ---
-title: Useful Commands
+title: ⌨️ Useful Commands
 description: Quick reference for common SanctumCraft player commands.
 ---
 

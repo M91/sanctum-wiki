@@ -1,5 +1,5 @@
 ---
-title: Server Information
+title: ℹ️ Server Information
 description: Addresses, links, and the basics of joining SanctumCraft.
 ---
 

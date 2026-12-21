@@ -1,5 +1,5 @@
 ---
-title: Welcome to SanctumCraft
+title: 🏰 Welcome to SanctumCraft
 description: Find server information, joining guides, Survival basics, features, and help.
 ---
 
@@ -15,6 +15,8 @@ SanctumCraft is a Minecraft Survival network with custom rewards, NPCs, and play
 - [Worlds and Random Teleport](./basics/worlds-and-rtp/) — choose a destination and travel safely
 - [Voting](./guides/voting/) — earn and collect vote keys
 - [Daily Rewards](./features/daily-rewards/) — claim the Sanctum Steward's calendar
+
+- [Spawner Broker](./features/spawner-broker/) — trade Spawner IOUs for mob spawners
 - [Getting Help](./guides/getting-help/) — contact staff through an in-game ticket
 
 Browse the **Information**, **Crossplay**, **Basics**, **Features**, and **Help** sections for more guides.

@@ -1,5 +1,5 @@
 ---
-title: Angler
+title: 🎣 Angler
 description: Redeem an Angler IOU for Angler's Choice.
 ---
 

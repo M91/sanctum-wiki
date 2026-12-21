@@ -1,5 +1,5 @@
 ---
-title: Player Titles
+title: 🏷️ Player Titles
 description: Unlock and equip a title beside your player name.
 ---
 

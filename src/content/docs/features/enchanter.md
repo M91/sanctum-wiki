@@ -1,5 +1,5 @@
 ---
-title: Enchanter
+title: 📚 Enchanter
 description: Trade Enchanter's Writs for a choice of gear kits.
 ---
 

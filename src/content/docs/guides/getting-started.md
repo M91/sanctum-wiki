@@ -1,5 +1,5 @@
 ---
-title: Getting Started
+title: 🌱 Getting Started
 description: Join SanctumCraft and find your first Survival activities.
 ---
 

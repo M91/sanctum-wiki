@@ -1,5 +1,5 @@
 ---
-title: Applications and Polls
+title: 📋 Applications and Polls
 description: Open private application and community poll links from the server.
 ---
 
@@ -11,8 +11,8 @@ Run `/app` in Minecraft to receive a private link to the Sanctum application cen
 
 ## Community polls
 
-Run `/poll` in Minecraft to receive a private link to community polls. The page shows polls available to you and results when they are available. An expired link can be replaced by running `/poll` again.
+You can [browse polls and see results](https://sanctumcraft.com/poll.php) without a session. To vote, run `/poll` in Minecraft for a private voting link. If it expires, run `/poll` again.
 
 ![pollspage](/assets/polls.png)
 
-Both commands require your Minecraft account to be linked to Discord. If you have not linked yet, start a verification request in Discord and use `/verify` in game to confirm it. Keep the private links to yourself. You can still use `/vote` without a Discord link.
+The `/app` and `/poll` commands require your Minecraft account to be linked to Discord. If you have not linked yet, start a verification request in Discord and use `/verify` in game to confirm it. Keep private links to yourself. You can browse poll results and use `/vote` without a Discord link.

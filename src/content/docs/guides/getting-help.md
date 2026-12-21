@@ -1,5 +1,5 @@
 ---
-title: Getting Help
+title: 🛟 Getting Help
 description: Open an in-game support ticket and follow its replies.
 ---
 
