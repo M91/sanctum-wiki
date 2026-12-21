@@ -5,7 +5,12 @@ export default defineConfig({
   site: 'https://wiki.sanctumcraft.com',
   integrations: [
     starlight({
-      title: 'SanctumCraft Wiki',
+      title: 'Wiki',
+      logo: {
+        src: './src/assets/sanctum-cube2.png',
+        alt: 'SanctumCraft',
+      },
+      favicon: '/favicon.ico',
       description: 'Guides, systems, and lore for the SanctumCraft network.',
       customCss: ['./src/styles/custom.css'],
       tableOfContents: false,
@@ -13,26 +18,28 @@ export default defineConfig({
         { slug: 'index', label: '🏠 Home' },
         {
           label: '📖 Information',
-          items: ['information/server-information', 'information/community-participation'],
+          items: ['information/server-information', 'information/applications', 'information/polls',
+            'information/ranks-and-kits'],
         },
         {
           label: '🎮 Crossplay',
-          items: ['crossplay/joining'],
+          items: ['crossplay/java', 'crossplay/bedrock'],
         },
         {
           label: '🧭 Basics',
-          items: ['guides/getting-started', 'basics/worlds-and-rtp', 'basics/commands'],
+          items: ['guides/getting-started', 'guides/account-linking', 'basics/worlds-and-rtp',
+            'basics/land-claims', 'basics/commands'],
         },
         {
           label: '✨ Features',
           items: ['guides/voting', 'features/vote-crates', 'features/daily-rewards',
             'features/ious-and-bank', 'features/enchanter', 'features/angler',
             'features/spawner-broker',
-            'features/mob-balls', 'features/titles'],
+            'features/mob-balls', 'features/sanctumtokens', 'features/titles'],
         },
         {
           label: '🛟 Help',
-          items: ['guides/getting-help'],
+          items: ['guides/common-problems', 'guides/getting-help'],
         },
       ],
     }),
