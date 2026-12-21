@@ -13,7 +13,7 @@ export default defineConfig({
         { slug: 'index', label: 'Home' },
         {
           label: 'Information',
-          items: ['information/server-information'],
+          items: ['information/server-information', 'information/community-participation'],
         },
         {
           label: 'Crossplay',
@@ -26,7 +26,8 @@ export default defineConfig({
         {
           label: 'Features',
           items: ['guides/voting', 'features/vote-crates', 'features/daily-rewards',
-            'features/ious-and-bank', 'features/mob-balls', 'features/titles'],
+            'features/ious-and-bank', 'features/enchanter', 'features/angler',
+            'features/mob-balls', 'features/titles'],
         },
         {
           label: 'Help',

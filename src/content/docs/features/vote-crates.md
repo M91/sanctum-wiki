@@ -16,3 +16,5 @@ At the matching Vote Crate, **left-click** to preview the prizes and **right-cli
 Two genuine keys of the same tier make one key of the next tier. Place them in separate crafting-grid slots, or hold a key and run `/sg keys upgrade`. Vote Crates run from **Tier I through Tier V**.
 
 If you receive an IOU from a crate, see [IOUs and the Bank](/features/ious-and-bank/) before trading or redeeming it.
+
+![Vote Crate I](/assets/vote_crate.png)

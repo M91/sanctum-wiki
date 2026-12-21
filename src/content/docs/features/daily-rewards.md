@@ -9,6 +9,8 @@ Talk to the **Sanctum Steward** at Survival spawn or run `/daily`. The calendar 
 
 Each player has their own 31-day sequence. The next reward unlocks **24 hours after your previous claim**. If **48 hours** pass without another claim, your progress resets to Day 1.
 
+![The Sanctum Steward at Survival spawn](/assets/sanctum_steward.png)
+
 ## Rewards
 
 The calendar includes SanctumTokens IOUs, AuraSkills XP charges, useful items, and Vote Crate keys. Larger rewards appear on Days 1, 7, 14, and 31. Day 31 includes a choice of bonus reward alongside its fixed rewards.
@@ -16,3 +18,5 @@ The calendar includes SanctumTokens IOUs, AuraSkills XP charges, useful items, a
 Token rewards arrive as tradeable IOUs. See [IOUs and the Bank](/features/ious-and-bank/) for how to store or redeem them. See [Vote Crates](/features/vote-crates/) for using keys.
 
 Make room in your inventory before claiming. If something does not arrive, check `/rewards` and then [contact staff](/guides/getting-help/) with the day and approximate claim time.
+
+![The Sanctum Steward's daily rewards menu](/assets/steward_menu.png)
