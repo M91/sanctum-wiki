@@ -12,8 +12,25 @@ export default defineConfig({
       sidebar: [
         { slug: 'index', label: 'Home' },
         {
-          label: 'Player Guides',
-          items: ['guides/getting-started', 'guides/voting', 'guides/getting-help'],
+          label: 'Information',
+          items: ['information/server-information'],
+        },
+        {
+          label: 'Crossplay',
+          items: ['crossplay/joining'],
+        },
+        {
+          label: 'Basics',
+          items: ['guides/getting-started', 'basics/worlds-and-rtp', 'basics/commands'],
+        },
+        {
+          label: 'Features',
+          items: ['guides/voting', 'features/vote-crates', 'features/daily-rewards',
+            'features/ious-and-bank', 'features/mob-balls', 'features/titles'],
+        },
+        {
+          label: 'Help',
+          items: ['guides/getting-help'],
         },
       ],
     }),

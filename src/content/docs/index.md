@@ -1,6 +1,6 @@
 ---
 title: Welcome to SanctumCraft
-description: Start here for Survival, voting, rewards, and support.
+description: Find server information, joining guides, Survival basics, features, and help.
 ---
 
 SanctumCraft is a Minecraft Survival network with custom rewards, NPCs, and player-run adventures.
@@ -9,8 +9,12 @@ SanctumCraft is a Minecraft Survival network with custom rewards, NPCs, and play
 
 ## Start here
 
-- [Getting Started](./guides/getting-started/) — join Survival and find your first rewards
-- [Voting](./guides/voting/) — vote, collect keys, and upgrade them
+- [Server Information](./information/server-information/) — address, rules, and useful links
+- [Joining on Java or Bedrock](./crossplay/joining/) — current connection details
+- [Getting Started](./guides/getting-started/) — your first steps in Survival
+- [Worlds and Random Teleport](./basics/worlds-and-rtp/) — choose a destination and travel safely
+- [Voting](./guides/voting/) — earn and collect vote keys
+- [Daily Rewards](./features/daily-rewards/) — claim the Sanctum Steward's calendar
 - [Getting Help](./guides/getting-help/) — contact staff through an in-game ticket
 
-The wiki grows alongside the server. Guides describe features that players can use now; new systems will be added as they are tested.
+Browse the **Information**, **Crossplay**, **Basics**, **Features**, and **Help** sections for more guides.
