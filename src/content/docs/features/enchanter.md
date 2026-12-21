@@ -12,3 +12,5 @@ The Enchanter offers Miner's, Ranger's, Guardian's, Tidewalker's, Collector's, a
 Two genuine Enchanter's Writs can be crafted into one Master Enchanter's Writ. Check the kit preview before claiming so you know what it contains and how many Writs it needs.
 
 The Enchanter checks matching Writs anywhere in your inventory first, then uses [banked IOUs](/features/ious-and-bank/) for any shortfall. You do not need to hold a Writ to open the menu. Make inventory space for the kit before selecting it.
+
+![The Enchanter NPC at Survival spawn](/assets/enchanter.png)

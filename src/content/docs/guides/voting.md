@@ -13,6 +13,8 @@ Each confirmed vote earns one physical **Vote Key – Tier I**. Voting does not 
 
 Run `/rewards` to see how many keys are waiting, then `/rewards claim` to collect them. You can also use the **Vote Master** NPC at Survival spawn. Make inventory space first; an undelivered key stays pending.
 
+![The Vote Master NPC at Survival spawn](/assets/vote_master.png)
+
 Use a key at the matching Vote Crate. Left-click a crate to preview its prizes and right-click it to open it. See [Vote Crates](/features/vote-crates/) for rewards and tiers.
 
 ## Upgrade keys

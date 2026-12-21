@@ -16,3 +16,5 @@ After choosing a destination, wait for the warmup message. Stand still when usin
 The server shows how many teleports remain before a cooldown and tells you when you can use RTP again. A destination may also be unavailable while its world is closed or under maintenance.
 
 If a teleport fails repeatedly, open a [support ticket](/guides/getting-help/) and include the destination and approximate time.
+
+![The random teleport destination menu](/assets/rtp_menu.png)

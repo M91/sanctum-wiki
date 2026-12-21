@@ -1,6 +1,6 @@
 ---
 title: Mob Balls
-description: Capture and release eligible mobs with CaptureSpawn's Mob Ball.
+description: Capture and release eligible mobs with SanctumCraft Mob Balls.
 ---
 
 ## Use a Mob Ball
@@ -9,4 +9,4 @@ Hold a **Mob Ball** and right-click an eligible mob to capture it. A filled Mob 
 
 Mob Balls cannot capture protected NPCs, players, or excluded mobs. Capture and release can also be blocked by world or region protection. If a release is denied, try an allowed location.
 
-If a ball says **Pokeball**, it may be an older item created before the name changed. New balls are named **Mob Ball**. Keep any filled older ball until you have released its mob safely.
+On Sanctum Survival, Mob Balls come from Vote Crates and cannot be crafted. Releasing a mob consumes the filled ball, so each ball can be used for one successful capture and release.
