@@ -11,4 +11,4 @@ The Animal Upgrade would help animals in affected chunks grow and recover: babie
 
 Exact animals, rates, limits, and upgrade costs are still being worked out. The upgrade would not breed animals automatically.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

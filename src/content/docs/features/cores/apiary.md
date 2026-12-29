@@ -11,4 +11,4 @@ The Apiary Upgrade would help nearby beehives and bee nests produce honey sooner
 
 The exact harvest behavior, rates, and upgrade costs have not been decided.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

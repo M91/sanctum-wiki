@@ -1,9 +1,9 @@
 ---
-title: 🧩 Core System
+title: 🧩 Core Nexus & Upgrades
 description: Learn how the Core Nexus and its upgrades will work on Survival.
 ---
 
-> **In development:** The Core System is being tested. These pages describe the current design and will be updated before the full release.
+> **In development:** The Core Nexus and Farming Upgrade are being tested. Other upgrades are planned, and these pages will be updated before release.
 
 The **Core Nexus** is the block that holds upgrades for a Lands claim. Place a Nexus in the claim, install an upgrade item, and use the Nexus menu to choose where its effect applies. Each claim needs its own Nexus.
 

@@ -11,4 +11,4 @@ The Forestry Upgrade would help saplings grow in affected chunks and make leaf c
 
 Supported trees, cleanup rules, rates, and upgrade costs are still being designed.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

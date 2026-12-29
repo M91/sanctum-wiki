@@ -11,4 +11,4 @@ The Smelting Upgrade would make furnaces, blast furnaces, and smokers process it
 
 Speeds, fuel rules, coverage, and upgrade costs will be added once they are settled.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

@@ -11,4 +11,4 @@ The Angler Upgrade would shorten the wait for a bite when someone is actively fi
 
 The fishing conditions, rates, and upgrade costs have not been decided.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

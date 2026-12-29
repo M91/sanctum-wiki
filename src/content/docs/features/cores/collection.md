@@ -11,4 +11,4 @@ The Collection Upgrade would move eligible item drops in its area into a chest l
 
 Chest access, claim permissions, collection range, transfer limits, and upgrade costs still need to be defined.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

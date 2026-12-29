@@ -11,4 +11,4 @@ The Sanctuary Upgrade would offer configurable protection for farmland and crops
 
 The exact protections, controls, and upgrade costs still need to be decided alongside Lands claim rules.
 
-For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core System.
+For now, see the [Core Nexus guide](/features/cores/nexus/) for how upgrades fit into the Core Nexus.

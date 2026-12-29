@@ -34,4 +34,4 @@ To raise a Farming Upgrade, you need **another Farming Upgrade of the same curre
 
 Upgrading an installed Farming Upgrade keeps its selected chunks. Breaking and replacing the Nexus keeps the installed upgrade but clears the chunk selection.
 
-See the [Core System overview](/features/cores/overview/) for other planned upgrades.
+See the [Core Nexus overview](/features/cores/overview/) for other planned upgrades.

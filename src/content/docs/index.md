@@ -17,7 +17,7 @@ SanctumCraft is a Minecraft Survival network with custom rewards, NPCs, and play
 - [Land Claims](./basics/land-claims/) — protect your long-term build
 - [Voting](./guides/voting/) — earn and collect vote keys
 - [Daily Rewards](./features/daily-rewards/) — claim the Sanctum Steward's calendar
-- [Core System](./features/cores/overview/) — preview the Core Nexus and its upgrades
+- [Core Nexus & Upgrades](./features/cores/overview/) — preview the Core Nexus and its upgrades
 
 - [Spawner Broker](./features/spawner-broker/) — trade Spawner IOUs for mob spawners
 - [SanctumTokens and Trading](./features/sanctumtokens/) — balances, payments, and Token IOUs

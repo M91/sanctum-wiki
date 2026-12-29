@@ -38,4 +38,4 @@ If the claim is deleted or changed so the Nexus or a selected chunk no longer be
 
 The Nexus menu also has a dye button to show or hide the optional overhead upgrade summary. Disabled claim warnings remain visible. The console screen lights up when a Farming Upgrade is active in selected chunks.
 
-See the [Core System overview](/features/cores/overview/) for all upgrade pages.
+See the [Core Nexus overview](/features/cores/overview/) for all upgrade pages.
