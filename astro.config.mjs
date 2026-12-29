@@ -32,7 +32,7 @@ export default defineConfig({
         },
         {
           label: '✨ Features',
-          items: ['guides/voting', 'features/vote-crates', 'features/daily-rewards',
+          items: ['guides/voting', 'features/vote-crates', 'features/harvesting', 'features/daily-rewards',
             'features/ious-and-bank', 'features/enchanter', 'features/angler',
             'features/spawner-broker',
             'features/mob-balls', 'features/sanctumtokens', 'features/titles'],
