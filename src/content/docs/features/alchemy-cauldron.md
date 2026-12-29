@@ -1,16 +1,8 @@
 ---
-title: 🧪 Alchemy Cauldron
-description: A planned standalone potion-producing block.
+title: 🧪 Alchemy Cauldron (earlier plan)
+description: The potion concept has moved to the planned Alchemy Upgrade.
 ---
 
-> **In development:** The Alchemy Cauldron is a planned system. It cannot be used on Survival yet, and its final rules and costs may change.
+The earlier plan used a standalone Alchemy Cauldron block. The current proposal is an **Alchemy Upgrade installed in the Core Nexus** that manages linked cauldrons in the same Lands claim.
 
-The **Alchemy Cauldron** is planned as its own placeable block for potions. It is separate from the [Core Nexus](/features/cores/nexus/) and does not go into an upgrade slot.
-
-## Planned idea
-
-Place the cauldron beneath water-fed pointed dripstone, then add a standard drinkable potion to set the potion it reproduces. Over time, the water-fed cauldron would make more portions of that potion. Players would collect them manually with glass bottles. No ongoing fuel or potion ingredients are planned after the starting potion.
-
-The plan has five tiers, with higher tiers making new portions faster. Upgrading would use another cauldron of the same tier, and upgraded cauldrons would remain tradable. Stronger and extended versions of standard drinkable potions are part of the plan; splash and lingering potions would still need their usual separate brewing step.
-
-Exact refill times, capacity, setup checks, costs, and the final menu are still being designed.
+Read the [Alchemy Upgrade plan](/features/cores/alchemy/) for the current idea. This older URL remains here for existing links.

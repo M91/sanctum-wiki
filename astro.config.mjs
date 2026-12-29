@@ -35,14 +35,19 @@ export default defineConfig({
           items: ['guides/voting', 'features/vote-crates', 'features/harvesting', 'features/daily-rewards',
             'features/ious-and-bank', 'features/enchanter', 'features/angler',
             'features/spawner-broker',
-            { label: '🧩 Core Nexus & Upgrades', items: [
-              'features/cores/overview', 'features/cores/nexus', 'features/cores/farming',
-              'features/cores/animal', 'features/cores/smelting', 'features/cores/apiary',
-              'features/cores/forestry', 'features/cores/collection', 'features/cores/angler',
-              'features/cores/sanctuary',
-            ] },
-            'features/alchemy-cauldron',
             'features/mob-balls', 'features/sanctumtokens', 'features/titles'],
+        },
+        {
+          label: '🖥️ Core Nexus',
+          items: [
+            'features/cores/overview',
+            'features/cores/nexus',
+            { label: '🧩 Upgrades', items: [
+              'features/cores/farming', 'features/cores/animal', 'features/cores/smelting',
+              'features/cores/apiary', 'features/cores/forestry', 'features/cores/collection',
+              'features/cores/angler', 'features/cores/sanctuary', 'features/cores/alchemy',
+            ] },
+          ],
         },
         {
           label: '🛟 Help',

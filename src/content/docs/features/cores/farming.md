@@ -3,9 +3,9 @@ title: 🌾 Farming Upgrade
 description: Farming tiers, selected chunks, growth bonuses, and upgrade costs.
 ---
 
-> **In testing:** Farming bonuses and the final Nexus appearance are still being checked in game. Values below describe the current build and may change before release.
+> **In testing:** Farming has been checked with wheat at Tier I and Tier V; other plants may still need balancing. Values below describe the current build and may change before release.
 
-Install a **Farming Upgrade** in a [Core Nexus](/features/cores/nexus/) on Survival. It affects only the chunks you select inside that Nexus's Lands claim. The upgrade itself is an item; it cannot be placed as a block.
+Install a **Farming Upgrade** in a [Core Nexus](/features/cores/nexus/) on Survival. It affects only the chunks you select inside that Nexus's Lands claim.
 
 Open the installed upgrade in the Nexus menu to **Manage Affected Chunks** or **Upgrade Farming**. The upgrade menu shows whether you have the required item, money, and materials. You can also hold an uninstalled Farming Upgrade and right-click the air to open its upgrade menu.
 
@@ -19,7 +19,7 @@ Open the installed upgrade in the Nexus menu to **Manage Affected Chunks** or **
 | IV | 16 | 3× | 35% |
 | V | 32 | 4× | 50% |
 
-The growth bonus responds to supported natural growth in selected chunks. Tested plants include crops such as wheat, plus sugar cane, cactus, kelp, and seagrass. Different plants grow in different ways, so their visible results may vary. The bonus harvest chance means **one extra matching produce item** when a player breaks a supported plant and it drops that item. It does not add an extra seed. The plant must be in an affected chunk; the Nexus does not boost the neighboring chunk automatically. Right-click harvesting with HarvestMaster has not yet been checked with this bonus.
+The growth bonus responds to supported natural growth in selected chunks. Tested plants include crops such as wheat, plus sugar cane, cactus, kelp, and seagrass. Different plants grow in different ways, so their visible results may vary. The bonus harvest chance means **one extra matching produce item** when a player breaks a supported plant and it drops that item, or right-click harvests a mature crop with HarvestMaster. It does not add an extra seed. The plant must be in an affected chunk; the Nexus does not boost the neighboring chunk automatically. In a Tier V HarvestMaster test, 54 mature wheat plants yielded 81 wheat and 155 seeds. Other crops and an unselected control plot still need checking.
 
 ## Upgrade costs
 

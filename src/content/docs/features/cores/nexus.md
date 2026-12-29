@@ -36,6 +36,6 @@ Breaking a Nexus returns the Nexus item with its installed upgrades recorded in 
 
 If the claim is deleted or changed so the Nexus or a selected chunk no longer belongs to its saved claim, the Nexus disables its effects and shows a warning overhead. Restore the claim and select chunks again. The saved owner can recover the Nexus if its original claim is gone.
 
-The Nexus menu also has a dye button to show or hide the optional overhead upgrade summary. Disabled claim warnings remain visible. The console screen lights up when a Farming Upgrade is active in selected chunks.
+The Nexus menu also has a dye button to show or hide the optional overhead upgrade summary. Disabled claim warnings remain visible. A white indicator on the console screen blinks when a Farming Upgrade is active in selected chunks.
 
 See the [Core Nexus overview](/features/cores/overview/) for all upgrade pages.
