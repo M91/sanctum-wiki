@@ -22,4 +22,8 @@ Start with the [Core Nexus guide](/features/cores/nexus/) for placement, access,
 | Angler | In development | [Angler Upgrade](/features/cores/angler/) |
 | Sanctuary | In development | [Sanctuary Upgrade](/features/cores/sanctuary/) |
 
-Only the Nexus is placed as a block. Upgrade items go inside it. The planned upgrade pages are placeholders until their effects and costs are decided.
+Only the Nexus is placed as a block. Upgrade items go inside it. Each in-development page describes an idea for that upgrade; its effect and costs may change before release.
+
+## Separate potion system
+
+The planned [Alchemy Cauldron](/features/alchemy-cauldron/) is a standalone potion-producing block. It has its own upgrades and does **not** install in the Core Nexus.

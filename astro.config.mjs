@@ -41,6 +41,7 @@ export default defineConfig({
               'features/cores/forestry', 'features/cores/collection', 'features/cores/angler',
               'features/cores/sanctuary',
             ] },
+            'features/alchemy-cauldron',
             'features/mob-balls', 'features/sanctumtokens', 'features/titles'],
         },
         {
